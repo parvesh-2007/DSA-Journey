@@ -1,14 +1,16 @@
 class Solution {
     public List<Integer> toggleLightBulbs(List<Integer> bulbs) {
-        HashMap<Integer, Integer> map = new HashMap<>();
+        HashSet<Integer> set = new HashSet<>();
         for(int i = 0; i< bulbs.size(); i++){
-            if(map.containsKey(bulbs.get(i))){
-                map.remove(bulbs.get(i));
+            int bulb =  bulbs.get(i);
+
+            if(set.contains(bulb)){
+                set.remove(bulb);
             } else{
-                map.put(bulbs.get(i), 1);
+                set.add(bulb);
             }
         }
-        List<Integer> ans = new ArrayList<>(map.keySet());
+        List<Integer> ans = new ArrayList<>(set);
         Collections.sort(ans);
         return ans;
         
