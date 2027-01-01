@@ -1,0 +1,1 @@
+<h2>majority-element Notes</h2><hr>[ Countdown 15m, actual time taken: 1hr 5m 30s ]
